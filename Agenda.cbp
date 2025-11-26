@@ -13,6 +13,7 @@
 				<Option compiler="gcc" />
 				<Compiler>
 					<Add option="-g" />
+					<Add directory="include" />
 				</Compiler>
 			</Target>
 			<Target title="Release">
@@ -22,6 +23,7 @@
 				<Option compiler="gcc" />
 				<Compiler>
 					<Add option="-O2" />
+					<Add directory="include" />
 				</Compiler>
 				<Linker>
 					<Add option="-s" />
@@ -32,7 +34,25 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="include/BaseDeDatos.h" />
+		<Unit filename="include/Curso.h" />
+		<Unit filename="include/GestorCursos.h" />
+		<Unit filename="include/GestorTareas.h" />
+		<Unit filename="include/MenuCursos.h" />
+		<Unit filename="include/MenuPrincipal.h" />
+		<Unit filename="include/MenuTareas.h" />
+		<Unit filename="include/Registro.h" />
+		<Unit filename="include/Tarea.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="src/BaseDeDatos.cpp" />
+		<Unit filename="src/Curso.cpp" />
+		<Unit filename="src/GestorCursos.cpp" />
+		<Unit filename="src/GestorTareas.cpp" />
+		<Unit filename="src/MenuCursos.cpp" />
+		<Unit filename="src/MenuPrincipal.cpp" />
+		<Unit filename="src/MenuTareas.cpp" />
+		<Unit filename="src/Registro.cpp" />
+		<Unit filename="src/Tarea.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>
